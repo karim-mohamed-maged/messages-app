@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: message-app
+
+twilio:
+  AUTH_TOKEN: ${TWILIO_AUTH_TOKEN}
+  ACCOUNT_SID: ${TWILIO_ACCOUNT_SID}
+  PHONE_NUMBER: ${TWILIO_PHONE_NUMBER}
